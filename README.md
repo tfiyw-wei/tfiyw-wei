@@ -17,15 +17,13 @@
 
 ## ✦ 精选项目
 
-### [饿了么 · 这一口，就是现在](https://github.com/tfiyw-wei/eleme-motion-landing-page)
+### [生图吧 · 多 Agent 电商场景图工坊](https://github.com/tfiyw-wei/scene-craft-agent)
 
-围绕「今天吃什么」展开的品牌体验概念作品：从美食发现、场景切换，到点餐筛选与配送演示，把一段使用流程做成可交互的原型。
+面向中小电商商家与运营的多 Agent 商品场景图生成平台：搭建主从三 Agent 架构（`Design_Agent` / `Proposal_Agent` / `Generate_Agent`），通过 `handoff_to_<名称>` 工具移交与本地工具抽象，打通「上传商品 → 需求追问 → 主体抠图 → 拍摄策划 → 场景渲染」端到端闭环，支持单张失败重试与卖点文案生成。
 
-`场景设计` `交互原型` `HTML / CSS / JavaScript`
+`多 Agent 架构` `Function Calling` `Python / Streamlit` `DeepSeek + Seedream`
 
-[在线体验 ↗](https://tfiyw-wei.github.io/eleme-motion-landing-page/) · [查看源码](https://github.com/tfiyw-wei/eleme-motion-landing-page)
-
-<sub>非官方概念作品。点餐助手使用本地示例菜单与规则筛选，未接入真实 AI 模型或交易系统。</sub>
+[查看源码 ↗](https://github.com/tfiyw-wei/scene-craft-agent) · [架构文档](https://github.com/tfiyw-wei/scene-craft-agent#主从三-agent-架构与任务移交)
 
 ### [Personal Website · WEI OS](https://github.com/tfiyw-wei/personal-website)
 
